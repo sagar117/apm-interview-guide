@@ -1,0 +1,126 @@
+{
+  "profile": {
+    "name": "Sagar Pawar",
+    "eyebrow": "PRODUCT MANAGER · EX-FLIPKART APM · IIT (BHU)",
+    "bio": "I share what I’ve learned about getting into product management, preparing for PM interviews, and building products.",
+    "photo": "profile.webp",
+    "photoPosition": "50% 42%",
+    "socials": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/sagar_pawaar/"
+      },
+      {
+        "label": "Topmate profile",
+        "url": "https://topmate.io/sagar_pawar01"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "title": "Start here",
+      "links": [
+        {
+          "title": "Book a 1:1 PM career call",
+          "description": "Career switches, interview prep and your next move",
+          "url": "https://topmate.io/sagar_pawar01/827542",
+          "tag": "1:1",
+          "featured": true
+        },
+        {
+          "title": "Explore free PM guides",
+          "description": "Roadmaps, case studies and interview frameworks",
+          "url": "../",
+          "tag": "FREE"
+        },
+        {
+          "title": "Find remote PM & APM jobs",
+          "description": "Browse the India-remote product roles list",
+          "url": "../remote-pm-jobs/",
+          "tag": "JOBS"
+        }
+      ]
+    },
+    {
+      "title": "Work with me",
+      "links": [
+        {
+          "title": "Discovery call",
+          "description": "15 minutes to discuss what you need help with",
+          "url": "https://topmate.io/sagar_pawar01/827544",
+          "tag": "15 MIN"
+        },
+        {
+          "title": "Résumé review",
+          "description": "Get feedback on your PM résumé",
+          "url": "https://topmate.io/sagar_pawar01/2418142",
+          "tag": "60 MIN"
+        },
+        {
+          "title": "1:1 mentorship",
+          "description": "Go deeper on a career or product challenge",
+          "url": "https://topmate.io/sagar_pawar01/827543",
+          "tag": "45 MIN"
+        }
+      ]
+    },
+    {
+      "title": "Digital products",
+      "links": [
+        {
+          "title": "Your first PM role",
+          "description": "A practical roadmap for non-tech professionals",
+          "url": "https://topmate.io/sagar_pawar01/2443406",
+          "tag": "GUIDE"
+        },
+        {
+          "title": "My Flipkart case deck",
+          "description": "The presentation that got me shortlisted",
+          "url": "https://topmate.io/sagar_pawar01/2445231",
+          "tag": "DECK"
+        },
+        {
+          "title": "APM case study prep",
+          "description": "1:1 coaching and the Flipkart case deck",
+          "url": "https://topmate.io/sagar_pawar01/2450939",
+          "tag": "BUNDLE"
+        }
+      ]
+    },
+    {
+      "title": "Free resources",
+      "links": [
+        {
+          "title": "Prepare your favourite product",
+          "description": "Turn an app you know into PM interview practice",
+          "url": "../favorite-product-guide/",
+          "tag": "INTERVIEWS"
+        },
+        {
+          "title": "Root cause analysis",
+          "description": "Practise breaking down a metric drop",
+          "url": "../rca-case-study-guide/",
+          "tag": "CASE STUDIES"
+        },
+        {
+          "title": "Naukri keyword guide",
+          "description": "Find keywords for the PM roles you want",
+          "url": "../naukri-keyword-guide/",
+          "tag": "JOB SEARCH"
+        },
+        {
+          "title": "SuperProfile setup guide",
+          "description": "Create a digital product or a 1:1 offer",
+          "url": "../superprofile-claude-guide/",
+          "tag": "CREATOR TOOLS"
+        },
+        {
+          "title": "Bengaluru PM jobs map",
+          "description": "Explore roles and office locations across the city",
+          "url": "https://app.suresume.com/",
+          "tag": "JOBS"
+        }
+      ]
+    }
+  ]
+}
